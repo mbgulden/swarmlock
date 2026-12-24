@@ -21,7 +21,7 @@ logging.basicConfig(
 logger = logging.getLogger("swarmsync")
 
 SWARMLOCK_SOCK = "/tmp/swarmlock.sock"
-SWARMLOCK_HOST = os.environ.get("SWARMLOCK_HOST", "100.83.32.92")
+SWARMLOCK_HOST = os.environ.get("SWARMLOCK_HOST", "127.0.0.1")
 SWARMLOCK_PORT = int(os.environ.get("SWARMLOCK_PORT", 40595))
 
 REPOS = ["swarmlock", "swarmproof", "swarmgate", "swarmsaga", "swarmledger"]
